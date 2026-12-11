@@ -1,0 +1,29 @@
+SoundCloud downloader - License and terms of use
+
+Copyright (c) 2026 Ferdy Kootker. All rights reserved.
+
+You may install and use this software ("the app") under the following terms.
+By choosing "Akkoord" (agree) when the app first starts, you accept them.
+
+1. Private use only
+   You may use the app only for your own private, non-commercial purposes.
+
+2. No redistribution
+   You may not sell, rent, publish or otherwise distribute the app, in
+   original or modified form. If someone else wants the app, share the
+   official download link instead.
+
+3. Your responsibility
+   Downloading tracks from SoundCloud may violate SoundCloud's terms of use
+   and the copyright of the artists. You alone are responsible for what you
+   download with the app and what you do with it.
+
+4. No warranty, no liability
+   The app is provided "as is", without warranty of any kind, express or
+   implied. In no event shall the author be liable for any claim, damages or
+   other liability arising from the use of the app.
+
+5. Third-party components
+   These terms apply only to the app's own code. FFmpeg and the other
+   third-party components keep their own licenses, which these terms do not
+   limit. See THIRD-PARTY-NOTICES.txt.
